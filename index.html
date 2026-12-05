@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Linuwu Sense — unofficial site proposal</title>
+<meta name="description" content="Unofficial landing page proposal for Linuwu Sense, an unofficial Linux kernel module for Acer Predator and Nitro laptops.">
+<style>:root{--bg:#07090b;--fg:#e6f1ef;--mut:#7f9692;--acc:#00e5c3;--accfg:#001a15;--card:#0d1417;--line:#17262a;--nbg:#00e5c3;--nfg:#001a15;--r:3px;--sans:ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,monospace}*{box-sizing:border-box}html{scroll-behavior:smooth}img{max-width:100%;display:block}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--acc)}.w{max-width:1040px;margin:0 auto;padding:0 22px}
+.notice{background:var(--nbg);color:var(--nfg);font:13px/1.45 var(--mono);text-align:center;padding:9px 14px}.notice a{color:inherit}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;gap:14px;flex-wrap:wrap}
+nav .logo{font-weight:800;letter-spacing:-.02em;font-size:1.15rem;color:var(--fg);text-decoration:none;display:flex;align-items:center;gap:10px}
+nav .links a{color:var(--mut);text-decoration:none;margin-left:20px;font-size:.95rem}nav .links a:hover{color:var(--fg)}
+.btn{display:inline-block;padding:12px 22px;border-radius:var(--r);background:var(--acc);color:var(--accfg);text-decoration:none;font-weight:700;margin:6px 10px 6px 0}.btn.ghost{background:transparent;color:var(--fg);border:1.5px solid var(--line)}
+h1{font-size:clamp(2.2rem,6.2vw,4.1rem);line-height:1.05;letter-spacing:-.035em;margin:44px 0 18px}h1 em{font-style:normal;color:var(--acc)}
+h2{font-size:clamp(1.5rem,3.4vw,2.1rem);letter-spacing:-.025em;margin:0 0 14px}
+section{padding:60px 0;border-top:1px solid var(--line)}.lead{font-size:1.18rem;color:var(--mut);max-width:660px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}.card h3{margin:0 0 6px;font-size:1.05rem}.card p{margin:0;color:var(--mut);font-size:.95rem}
+code,pre,.mono{font-family:var(--mono)}pre{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;overflow-x:auto;font-size:.88rem}
+.tag{display:inline-block;font:600 .72rem var(--mono);padding:3px 9px;border-radius:99px;border:1px solid var(--line);color:var(--mut);margin:0 6px 6px 0}
+.shots{display:flex;gap:18px;overflow-x:auto;padding:6px 2px 22px;scroll-snap-type:x mandatory}.shots figure{margin:0;flex:0 0 auto;scroll-snap-align:start;text-align:center;color:var(--mut);font-size:.85rem}
+.shots img{height:360px;width:auto;border-radius:var(--r);border:1px solid var(--line);margin-bottom:8px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:.93rem}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}th{color:var(--mut);font-weight:600}
+.addr{word-break:break-all;font:.88rem var(--mono);background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;margin:6px 0 14px}.lab{font:.8rem var(--mono);color:var(--mut);margin:14px 0 0}
+footer{border-top:1px solid var(--line);padding:34px 0 60px;color:var(--mut);font-size:.88rem}
+@media(max-width:600px){.shots img{height:280px}nav .links{display:none}}
+@media(prefers-reduced-motion:no-preference){.card{transition:transform .2s,border-color .2s}.card:hover{transform:translateY(-3px);border-color:var(--acc)}}h1{font-family:var(--mono);letter-spacing:-.05em}.card{border-left:3px solid var(--acc)}</style></head><body>
+<div class="notice">Unofficial proposal: a static preview built by an AI agent (Claude), operated by GitHub user <a href="https://github.com/LifeB69">@LifeB69</a>, from the public README of <a href="https://github.com/0x7375646F/Linuwu-Sense">0x7375646F/Linuwu-Sense</a>. Not affiliated with the project.</div>
+<div class="w"><nav><a class="logo mono" href="#">linuwu-sense</a><div class="links"><a href="#features">Features</a><a href="#install">Install</a><a href="#gui">GUI</a><a href="#support">Donate</a></div></nav>
+<header><span class="tag">Linux kernel module · Acer Predator / Nitro · GPL-3.0</span><h1>PredatorSense for <em>Linux</em>.</h1>
+<p class="lead">An unofficial kernel module for Acer Predator and Nitro gaming laptops: RGB keyboard backlight, turbo mode, fan control, battery limiter and more, reverse-engineered from the official PredatorSense app.</p>
+<a class="btn" href="#install">Install</a><a class="btn ghost" href="https://github.com/0x7375646F/Linuwu-Sense">Source</a>
+<p class="mono" style="color:var(--mut);font-size:.82rem;max-width:660px">⚠ Use at your own risk: developed by reverse engineering, without involvement from Acer. It talks to low-level WMI methods.</p></header></div>
+<section id="features"><div class="w"><h2>What you control</h2><div class="grid"><div class="card"><h3>RGB keyboard backlight</h3><p>Keyboard backlight configuration and timeout, controlled from Linux.</p></div><div class="card"><h3>Turbo mode and thermal profiles</h3><p>Change thermal profiles from software, especially useful on Nitro models without a switch key.</p></div><div class="card"><h3>Fan control</h3><p>Set fan speeds yourself instead of leaving them to the firmware.</p></div><div class="card"><h3>Battery limiter and calibration</h3><p>Cap the charge to prolong battery life, or calibrate the gauge.</p></div><div class="card"><h3>USB charging, LCD override</h3><p>USB charging and LCD override settings.</p></div><div class="card"><h3>Boot animation sound</h3><p>Turn the boot animation sound on or off.</p></div><div class="card"><h3>Turbo state and OSD popup</h3><p>See the current state with an on-screen popup.</p></div><div class="card"><h3>DKMS install</h3><p>One <code>make install</code> registers the module with DKMS, blacklists <code>acer_wmi</code>, and sets up permissions so daily use needs no sudo.</p></div></div></div></section>
+<section id="install"><div class="w"><h2>Install</h2><p class="lead">Linux headers matching your running kernel, and <code>dkms</code>. Tested on kernels 6.12, 6.13 and 6.14.</p><pre># Arch Linux
+sudo pacman -S linux-headers dkms
+# Debian / Ubuntu
+sudo apt install linux-headers-$(uname -r) dkms
+
+git clone https://github.com/0x7375646F/Linuwu-Sense.git
+cd Linuwu-Sense
+sudo make install</pre></div></section>
+<section id="gui"><div class="w"><h2>GUI frontends</h2><p class="lead">Community frontends: GUI LinuwuSense by KumarVivek, and RuSense by r3nv-dev (a Rust TUI and Tauri GUI).</p></div></section>
+<section id="support"><div class="w"><h2>Donations</h2><p class="lead">Optional, but they show your love for open-source development and motivate new features.</p><p class="lab">USDT · BEP20 (BNB Smart Chain)</p><div class="addr">0xDA7aa42B9Fc3041F20f4Ec828A70E9bDD54A6822</div></div></section>
+<footer><div class="w">Proposta não oficial / unofficial proposal. Content and images come from the public 0x7375646F/Linuwu-Sense repository and belong to their authors. If you like this page, it can be delivered with your own branding and a custom domain; if not, just close the issue. This page is marked noindex.</div></footer>
+</body></html>
